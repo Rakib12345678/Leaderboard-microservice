@@ -1,0 +1,9 @@
+/Users/zendot/Desktop/rocky/LeaderBoardCommon/modules/leaderboard-score-processor/src/main/java/com/leaderboard/processor/ScoreProcessorApplication.java
+/Users/zendot/Desktop/rocky/LeaderBoardCommon/modules/leaderboard-score-processor/src/main/java/com/leaderboard/processor/application/service/EventProcessorService.java
+/Users/zendot/Desktop/rocky/LeaderBoardCommon/modules/leaderboard-score-processor/src/main/java/com/leaderboard/processor/infrastructure/config/KafkaConsumerConfig.java
+/Users/zendot/Desktop/rocky/LeaderBoardCommon/modules/leaderboard-score-processor/src/main/java/com/leaderboard/processor/infrastructure/kafka/ScoreEventConsumer.java
+/Users/zendot/Desktop/rocky/LeaderBoardCommon/modules/leaderboard-score-processor/src/main/java/com/leaderboard/processor/infrastructure/postgres/entity/LeaderboardDefinitionEntity.java
+/Users/zendot/Desktop/rocky/LeaderBoardCommon/modules/leaderboard-score-processor/src/main/java/com/leaderboard/processor/infrastructure/postgres/entity/LeaderboardScoreEntity.java
+/Users/zendot/Desktop/rocky/LeaderBoardCommon/modules/leaderboard-score-processor/src/main/java/com/leaderboard/processor/infrastructure/postgres/repository/JpaLeaderboardDefinitionRepository.java
+/Users/zendot/Desktop/rocky/LeaderBoardCommon/modules/leaderboard-score-processor/src/main/java/com/leaderboard/processor/infrastructure/postgres/repository/JpaScoreRepository.java
+/Users/zendot/Desktop/rocky/LeaderBoardCommon/modules/leaderboard-score-processor/src/main/java/com/leaderboard/processor/infrastructure/redis/RedisScoreRepository.java

@@ -1,0 +1,5 @@
+com/leaderboard/event/EventType.class
+com/leaderboard/event/LeaderboardEvent.class
+com/leaderboard/event/ScoreUpdatedEvent.class
+com/leaderboard/event/LeaderboardCreatedEvent.class
+com/leaderboard/event/LeaderboardResetEvent.class

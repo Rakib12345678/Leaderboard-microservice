@@ -1,0 +1,11 @@
+com/leaderboard/processor/infrastructure/postgres/entity/LeaderboardScoreEntity.class
+com/leaderboard/processor/infrastructure/kafka/ScoreEventConsumer.class
+com/leaderboard/processor/infrastructure/redis/RedisScoreRepository$1.class
+com/leaderboard/processor/infrastructure/postgres/entity/LeaderboardScoreEntity$LeaderboardScoreId.class
+com/leaderboard/processor/application/service/EventProcessorService.class
+com/leaderboard/processor/infrastructure/config/KafkaConsumerConfig.class
+com/leaderboard/processor/infrastructure/postgres/repository/JpaScoreRepository.class
+com/leaderboard/processor/infrastructure/redis/RedisScoreRepository.class
+com/leaderboard/processor/infrastructure/postgres/entity/LeaderboardDefinitionEntity.class
+com/leaderboard/processor/infrastructure/postgres/repository/JpaLeaderboardDefinitionRepository.class
+com/leaderboard/processor/ScoreProcessorApplication.class
